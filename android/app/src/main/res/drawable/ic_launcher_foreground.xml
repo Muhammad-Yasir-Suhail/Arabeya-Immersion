@@ -1,0 +1,27 @@
+<!-- Jamal the camel (app mascot) on the teal launcher background. Drawn from the same shapes as js/mascot.js. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.47" android:scaleY="0.47" android:translateX="7" android:translateY="12.6">
+        <!-- ears -->
+        <group android:rotation="-38" android:pivotX="60" android:pivotY="62">
+            <path android:fillColor="#FFD9A066" android:pathData="M50,62 a10,16 0 1,0 20,0 a10,16 0 1,0 -20,0 Z"/>
+            <path android:fillColor="#FFF0C493" android:pathData="M55,63 a5,10 0 1,0 10,0 a5,10 0 1,0 -10,0 Z"/>
+        </group>
+        <group android:rotation="38" android:pivotX="140" android:pivotY="62">
+            <path android:fillColor="#FFD9A066" android:pathData="M130,62 a10,16 0 1,0 20,0 a10,16 0 1,0 -20,0 Z"/>
+            <path android:fillColor="#FFF0C493" android:pathData="M135,63 a5,10 0 1,0 10,0 a5,10 0 1,0 -10,0 Z"/>
+        </group>
+        <!-- head, tuft, muzzle -->
+        <path android:fillColor="#FFD9A066" android:pathData="M60,82 C60,56 78,44 100,44 C122,44 140,56 140,82 C140,94 137,102 133,108 L67,108 C63,102 60,94 60,82 Z"/>
+        <path android:fillColor="#FFB5793F" android:pathData="M86,50 Q90,34 99,42 Q105,30 113,45 Q119,40 118,52 Q108,45 100,51 Q92,45 86,50 Z"/>
+        <path android:fillColor="#FFF7E6C8" android:pathData="M67,113 a33,22 0 1,0 66,0 a33,22 0 1,0 -66,0 Z"/>
+        <!-- eyes -->
+        <path android:fillColor="#FF3A2A22" android:pathData="M73.5,84 a6.5,8 0 1,0 13,0 a6.5,8 0 1,0 -13,0 Z M113.5,84 a6.5,8 0 1,0 13,0 a6.5,8 0 1,0 -13,0 Z"/>
+        <path android:fillColor="#FFFFFFFF" android:pathData="M80.2,81 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0 Z M120.2,81 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0 Z"/>
+        <path android:strokeColor="#FFB5793F" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M71,79 Q80,72 89,79 M111,79 Q120,72 129,79"/>
+        <path android:strokeColor="#FF3A2A22" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M71,79 l-4,-4 M74,76 l-2,-5 M129,79 l4,-4 M126,76 l2,-5"/>
+        <!-- cheeks, nostrils, smile -->
+        <path android:fillColor="#8CF29A7E" android:pathData="M60,99 a7,4 0 1,0 14,0 a7,4 0 1,0 -14,0 Z M126,99 a7,4 0 1,0 14,0 a7,4 0 1,0 -14,0 Z"/>
+        <path android:strokeColor="#FF3A2A22" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M86,106 q4,-4 8,0 M106,106 q4,-4 8,0"/>
+        <path android:strokeColor="#FF3A2A22" android:strokeWidth="2.8" android:strokeLineCap="round" android:pathData="M100,117 L100,121 M88,121 Q100,130 112,121"/>
+    </group>
+</vector>
