@@ -1075,3 +1075,8 @@ input[lang="ar"], textarea[lang="ar"], input[dir="rtl"], textarea[dir="rtl"] { f
 .sent-jp, .reader-text, .passage { direction: rtl; text-align: start; unicode-bidi: isolate; }
 .jph[dir="rtl"] { unicode-bidi: isolate; }
 bdi.ar-run { font-size: 1.08em; }
+
+/* crawlable summary in index.html, visible only until the app has loaded */
+.seo-intro { max-width: 760px; margin: 0 auto; line-height: 1.6; }
+.seo-intro h1 { font-size: 1.6rem; color: var(--text, inherit); margin: 0 0 .5em; }
+.seo-intro li { margin: .3em 0; }

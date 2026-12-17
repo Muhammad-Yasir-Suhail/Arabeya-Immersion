@@ -112,6 +112,7 @@ export async function render(view) {
 
     <footer class="lp-foot"><a class="brand" href="#/welcome">${foxMark(34)}<span><b>Arabiya</b><small>Immersion</small></span></a>
       <nav><a href="${appHref}">Open the app</a>${isAndroid() ? '' : '<a href="dist/ArabiyaImmersion.apk" download>Android app</a>'}<a href="#/settings">Data sources &amp; licences</a></nav>
+      <nav class="lp-sisters">Also free: <a href="https://nihongo-immersion.vercel.app/">Learn Japanese</a><a href="https://zhongwen-immersion.vercel.app/">Learn Chinese</a><a href="https://hangugeo-immersion.vercel.app/">Learn Korean</a></nav>
       <small class="muted">Made for learners of Arabic. Dictionary and word list: English Wiktionary via kaikki.org (CC BY-SA 4.0); word frequency: FrequencyWords by Hermit Dave (CC BY-SA 4.0); sentences: Tatoeba (CC BY 2.0 FR).</small></footer>
   </div>`;
   view.querySelectorAll('.lp-nav nav a').forEach(a => a.onclick = e => { e.preventDefault(); view.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' }); });
